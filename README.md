@@ -1,5 +1,11 @@
 # @solidexpert/ngx-query-builder
 
+<!-- solidexpert-ecosystem-start -->
+[![npm version](https://img.shields.io/npm/v/%40solidexpert%2Fngx-query-builder?color=cb3837&label=npm)](https://www.npmjs.com/package/@solidexpert/ngx-query-builder) [![Docs](https://img.shields.io/badge/docs-docs.solid.expert-3f78e0)](https://docs.solid.expert/library/ngx-query-builder) [![Maintained by Solidexpert](https://img.shields.io/badge/maintained%20by-solid.expert-1f2937)](https://solid.expert)
+
+> **Documentation:** [https://docs.solid.expert/library/ngx-query-builder](https://docs.solid.expert/library/ngx-query-builder) · **npm:** [`@solidexpert/ngx-query-builder`](https://www.npmjs.com/package/@solidexpert/ngx-query-builder) · **GitHub:** [solidexpert-ltd/ngx-query-builder](https://github.com/solidexpert-ltd/ngx-query-builder) · **Website:** [solid.expert](https://solid.expert)
+<!-- solidexpert-ecosystem-end -->
+
 A modern Angular (v15+) query builder inspired by jQuery QueryBuilder and rebuilt with standalone components. It ships sensible defaults, rich templating hooks, and full forms support so you can compose visual query editors that match your domain.
 
 ## Features

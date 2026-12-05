@@ -4,7 +4,7 @@
     "type": "git",
     "url": "git+https://github.com/solidexpert-ltd/ngx-query-builder.git"
   },
-  "description": "Angular library for building query strings",
+  "description": "Modern standalone Angular 22 visual query builder component with custom templates and reactive forms support.",
   "keywords": [
     "angular",
     "query",
@@ -14,7 +14,7 @@
   ],
   "author": "Solidexpert",
   "license": "MIT",
-  "homepage": "https://solid.expert",
+  "homepage": "https://docs.solid.expert/library/ngx-query-builder",
   "version": "22.0.0",
   "scripts": {
     "build": "ng-packagr -p ng-package.json",
@@ -39,5 +39,8 @@
     "ng-packagr": "22.3.0",
     "rxjs": "^7.8.2",
     "typescript": "~6.0.3"
+  },
+  "bugs": {
+    "url": "https://github.com/solidexpert-ltd/ngx-query-builder/issues"
   }
 }
